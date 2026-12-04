@@ -1,0 +1,231 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><!-- Runs before anything is drawn, so a stored light or dark choice applies without a flash (answer 24b). --><script>(function(){const themeStorageKey = "theme";
+
+  (function () {
+    var root = document.documentElement;
+    // Marks that scripts run, so the styles can show the controls that need them.
+    root.setAttribute('data-js', '');
+    try {
+      var theme = localStorage.getItem(themeStorageKey);
+      if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+    } catch (error) {
+      // Storage is blocked: follow the device.
+    }
+  })();
+})();</script><title>網站導覽 — Teng-Hsun Wang 王騰勳</title><meta name="description" content="幫助第一次來到網站的人了解網站功能與內容"><!-- Proves to Google Search Console that this site is turtle's (2026-11-27). Keep it: removing it ends the verification. --><meta name="google-site-verification" content="_vB3SQ0OhsQGhdz2BOhbVBBd2CWeC2HaBi-l7yTFRIk"><link rel="canonical" href="https://tenghsunwang.github.io/zh/blog/site-guide/"><link rel="alternate" hreflang="en" href="https://tenghsunwang.github.io/blog/site-guide/"><link rel="alternate" hreflang="zh-Hant" href="https://tenghsunwang.github.io/zh/blog/site-guide/"><link rel="alternate" hreflang="x-default" href="https://tenghsunwang.github.io/blog/site-guide/"><meta property="og:type" content="article"><meta property="og:site_name" content="Teng-Hsun Wang 王騰勳"><meta property="og:title" content="網站導覽"><meta property="og:description" content="幫助第一次來到網站的人了解網站功能與內容"><meta property="og:url" content="https://tenghsunwang.github.io/zh/blog/site-guide/"><meta property="og:locale" content="zh_TW"><meta property="og:locale:alternate" content="en_US"><meta property="og:image" content="https://tenghsunwang.github.io/zh/blog/site-guide/share.png?v=5e5491ef"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="網站導覽"><meta name="twitter:card" content="summary_large_image"><!-- Site icon (question 91): tabs and search results use the SVG, which turns gold in dark
+     mode like the site; the .ico is for older browsers and apps that ask for /favicon.ico; the
+     PNG is the iPhone home screen tile. The files are in public/. --><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="sitemap" href="/sitemap-index.xml"><!-- Fonts: the files are part of this site (astro.config.mjs). Inter is fetched early because every page uses it. --><style>@font-face{font-family:Inter-5720d98ea1b8fc36;src:url("/_astro/fonts/cb13050e68e771d7.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 900;font-style:normal;}@font-face{font-family:"Inter-5720d98ea1b8fc36 fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}:root{--font-inter:Inter-5720d98ea1b8fc36,"Inter-5720d98ea1b8fc36 fallback: Arial","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans TC",sans-serif;}</style><link rel="preload" href="/_astro/fonts/cb13050e68e771d7.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"JetBrains Mono-e91520fd6e1632a9";src:url("/_astro/fonts/bf8ca0316d388fb6.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 800;font-style:normal;}@font-face{font-family:"JetBrains Mono-e91520fd6e1632a9 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:100 800;font-style:normal;size-adjust:99.9837%;ascent-override:102.0166%;descent-override:30.0049%;}:root{--font-jetbrains-mono:"JetBrains Mono-e91520fd6e1632a9","JetBrains Mono-e91520fd6e1632a9 fallback: Courier New","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans TC",monospace;}</style><style>.translation-notice[data-astro-cid-e2c44tfb]{border:var(--border-thin) solid var(--color-line);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text);font-family:var(--font-mono);font-size:var(--text-xs);line-height:var(--leading-body);margin:0;padding:.625rem .875rem}.translation-notice[data-astro-cid-e2c44tfb] a[data-astro-cid-e2c44tfb]{text-decoration-thickness:var(--border-thin);text-underline-offset:3px;white-space:nowrap}
+</style><link rel="stylesheet" href="/_astro/article_layout.BgWvSzU6.css"><link rel="stylesheet" href="/_astro/global.Z9TT_Y5r.css"></head><body><a class="skip-link" href="#main" data-astro-cid-qeuwcx36>跳到主要內容</a><header class="site-header" data-site-header data-astro-cid-slloljhn><div class="frame bar" data-astro-cid-slloljhn><a class="brand" href="/zh/" data-astro-cid-slloljhn><span class="brand-latin" lang="en" data-astro-cid-slloljhn>Teng-Hsun Wang</span><span class="brand-han" data-astro-cid-slloljhn>王騰勳</span></a><button class="menu-button" type="button" aria-label="選單" aria-expanded="false" aria-controls="site-menu" data-disclosure data-astro-cid-slloljhn><span class="when-closed" data-astro-cid-slloljhn><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 6h16" />
+  <path d="M7 12h13" />
+  <path d="M10 18h10" />
+</svg>
+</span><span class="when-open" data-astro-cid-slloljhn><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</span></button><nav class="menu" id="site-menu" aria-label="主選單" data-disclosure-panel data-astro-cid-slloljhn><ul data-astro-cid-slloljhn><li data-astro-cid-slloljhn><a href="/zh/" data-astro-cid-slloljhn>首頁</a></li><li data-astro-cid-slloljhn><a href="/zh/blog/" data-current data-astro-cid-slloljhn>文章</a></li><li data-astro-cid-slloljhn><a href="/zh/schedule/" data-astro-cid-slloljhn>行程</a></li><li data-astro-cid-slloljhn><a href="/zh/about/" data-astro-cid-slloljhn>關於</a></li></ul></nav><div class="tools" data-astro-cid-slloljhn><a class="language-switch" href="/blog/site-guide/" lang="en" hreflang="en" aria-label="English" data-language-switch="en" data-storage-key="language" data-astro-cid-c3bkegfl>EN</a><script type="module">document.addEventListener(`click`,e=>{let t=e.target instanceof Element?e.target.closest(`[data-language-switch]`):null;if(t)try{localStorage.setItem(t.dataset.storageKey,t.dataset.languageSwitch)}catch{}});</script><div class="theme-switch" data-theme-switch data-storage-key="theme" data-astro-cid-rsqeiz6u><button class="button" type="button" aria-label="深淺色" aria-expanded="false" aria-controls="theme-panel" data-disclosure data-astro-cid-rsqeiz6u><span class="current" data-shows="light" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</svg>
+</span><span class="current" data-shows="dark" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</svg>
+</span><span class="current" data-shows="system" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" />
+  <path d="M7 20h10" />
+  <path d="M9 16v4" />
+  <path d="M15 16v4" />
+</svg>
+</span></button><fieldset class="panel" id="theme-panel" data-disclosure-panel data-astro-cid-rsqeiz6u><legend class="visually-hidden" data-astro-cid-rsqeiz6u>深淺色</legend><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="light" data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</svg>
+淺色</span></label><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="dark" data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</svg>
+深色</span></label><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="system" checked data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" />
+  <path d="M7 20h10" />
+  <path d="M9 16v4" />
+  <path d="M15 16v4" />
+</svg>
+跟隨系統</span></label></fieldset></div><script type="module">var e=document.documentElement,t=document.querySelectorAll(`[data-theme-switch]`),n=t[0]?.dataset.storageKey??`theme`,r=e=>e===`light`||e===`dark`||e===`system`;function i(){let t=e.getAttribute(`data-theme`);return t===`light`||t===`dark`?t:`system`}function a(t){t===`system`?e.removeAttribute(`data-theme`):e.setAttribute(`data-theme`,t);for(let e of document.querySelectorAll(`[data-theme-switch] input[type="radio"]`))e.checked=e.value===t}function o(e){try{e===`system`?localStorage.removeItem(n):localStorage.setItem(n,e)}catch{}}a(i());for(let e of t)e.addEventListener(`change`,e=>{let t=e.target;t instanceof HTMLInputElement&&r(t.value)&&(a(t.value),o(t.value))});window.addEventListener(`storage`,e=>{e.key===n&&a(r(e.newValue)?e.newValue:`system`)});</script></div></div></header><script type="module">var e=document.querySelectorAll(`[data-site-header]`),t=()=>{for(let t of e)t.toggleAttribute(`data-scrolled`,window.scrollY>0)};t(),window.addEventListener(`scroll`,t,{passive:!0});var n=()=>document.querySelectorAll(`[data-disclosure]`),r=e=>document.getElementById(e.getAttribute(`aria-controls`)??``),i=e=>e.getAttribute(`aria-expanded`)===`true`;function a(e,t){e.setAttribute(`aria-expanded`,String(t)),r(e)?.toggleAttribute(`data-open`,t)}document.addEventListener(`click`,e=>{let t=e.target instanceof Element?e.target:null,o=t?.closest(`[data-disclosure]`)??null;for(let e of n())e===o?a(e,!i(e)):i(e)&&!r(e)?.contains(t)&&a(e,!1)}),document.addEventListener(`keydown`,e=>{if(e.key===`Escape`)for(let e of n())i(e)&&(a(e,!1),e.focus())});</script><main id="main" class="frame" tabindex="-1" data-astro-cid-qeuwcx36><div class="content wide" data-astro-cid-qeuwcx36><div class="article-page has-toc" data-article data-article-title="網站導覽"><article class="article"><header class="article-header"><h1 class="article-title">網站導覽</h1><p class="article-dates"><time datetime="2026-11-29">2026 年 11 月 29 日</time></p></header><details class="toc toc-folded"><summary>目錄</summary><nav aria-label="目錄"><ol class="toc-list"><li><a href="#a-few-tips" data-toc-link="a-few-tips">小提醒</a></li><li class="is-sub"><a href="#language-and-theme" data-toc-link="language-and-theme">語言與深淺色</a></li><li class="is-sub"><a href="#ai-translation-labels" data-toc-link="ai-translation-labels">AI 翻譯標記</a></li><li><a href="#whats-on-the-site" data-toc-link="whats-on-the-site">網站上有什麼？</a></li><li class="is-sub"><a href="#on-every-page" data-toc-link="on-every-page">每一頁</a></li><li class="is-sub"><a href="#home" data-toc-link="home">首頁</a></li><li class="is-sub"><a href="#schedule" data-toc-link="schedule">行程</a></li><li class="is-sub"><a href="#about" data-toc-link="about">關於</a></li><li class="is-sub"><a href="#blog-posts" data-toc-link="blog-posts">文章頁</a></li><li><a href="#whats-still-to-come" data-toc-link="whats-still-to-come">網站未來還會有什麼？</a></li><li><a href="#getting-in-touch" data-toc-link="getting-in-touch">如何聯繫我？</a></li></ol></nav></details><div class="prose"><p>早安午安晚安，歡迎來到我的個人網站。我是王騰勳，目前就讀於國立臺灣大學資訊工程學系。這篇文章是寫給第一次到訪的你，會帶你快速瀏覽這個網站的功能和內容。</p>
+<h2 id="a-few-tips">小提醒</h2>
+<h3 id="language-and-theme">語言與深淺色</h3>
+<p>每一頁的右上角有兩個按鈕，可以依照你的習慣調整閱讀方式：</p>
+<ul>
+<li><strong>語言</strong>：語言按鈕可以切換中文和英文。</li>
+<li><strong>深淺色</strong>：圖示按鈕可以選淺色、深色或跟隨系統。</li>
+</ul>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>補充</span></summary><div class="callout-body"><p>語言和深淺色的預設都是跟隨系統，手動選擇過後網站會保留選擇，下次自動使用該選擇。</p></div></details>
+<h3 id="ai-translation-labels">AI 翻譯標記</h3>
+<p>網站上有些內容我暫時只用一種語言撰寫，再請 AI 翻譯成另一種語言，並在翻譯版加上標記。這些翻譯我都讀過，確認語意大致正確；如有出入，仍以原文為準。我也會盡力提供完整的雙語版本。</p>
+<h2 id="whats-on-the-site">網站上有什麼？</h2>
+<h3 id="on-every-page">每一頁</h3>
+<p>除語言和深淺色的選擇外，在網站裡的每一頁都會有以下功能：</p>
+<ul>
+<li><strong>選單</strong>：在頁面最上方，有「首頁、文章、行程、關於」的選單，點擊後可以直接導向該頁面。</li>
+<li><strong>頁尾選單</strong>：在頁尾右下角，有 GitHub 和 Email 小圖示，點 GitHub 會在新分頁打開我的 GitHub。</li>
+</ul>
+<details class="callout callout-tip" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7"></path>
+  <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3"></path>
+  <path d="M9.7 17l4.6 0"></path>
+</svg>提示</span></summary><div class="callout-body"><p>點擊 Email 後會有一張小卡片，「複製」會複製 gmail 地址到剪貼簿，「寄信」會跳出系統預設的應用程式並填寫好收件人。</p></div></details>
+<h3 id="home">首頁</h3>
+<p>首頁會有名字、身分、自我介紹、GitHub 和 Email 按鈕，我還沒找到適合放在首頁的照片（非常抱歉）。</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>補充</span></summary><div class="callout-body"><p>如果有推薦的照片或可行的想法，拜託告訴我 QAQ</p></div></details>
+<p>我希望之後首頁能有近況分享，以及網站更新紀錄，讓你可以更快速地知道最近網站有什麼更新，我相信這個我會優先做的。</p>
+<h3 id="schedule">行程</h3>
+<p>行程有提供月和週兩種顯示方式，可以看得到我哪些時段有事（每件事顯示類別，或只寫「私人事項」）。預設時間是台北時間，如果你在不同時區，可以切換成你自己的時區。</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>補充</span></summary><div class="callout-body"><p>不用登入就能看行程。如果行程載入失敗，表格會先空著，並顯示「行程暫時載入不了」，可以按重試。</p></div></details>
+<details class="callout callout-details"><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 5h8"></path>
+  <path d="M13 9h5"></path>
+  <path d="M13 15h8"></path>
+  <path d="M13 19h5"></path>
+  <path d="M3 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4"></path>
+  <path d="M3 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4"></path>
+</svg>細節</span></summary><div class="callout-body"><p>如果我有授權你的帳號，請用我給你的連結登入 Google 帳號。登入後會顯示事項細節以及待辦清單。</p><p>沒有登出或清除網站資料的話，下次開啟頁面時會保留登入。</p></div></details>
+<h3 id="about">關於</h3>
+<p>想要更了解我的話，歡迎前往關於頁面。最上面是我的名字和聯絡方式，下面有完整的自我介紹、學歷與經歷。目前經歷還很少，我希望未來可以慢慢增加 :D</p>
+<h3 id="blog-posts">文章頁</h3>
+<p>每篇文章都有發布日期和分享區塊；更新過的文章會加上更新日期，有小標題的文章會有目錄。</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>補充</span></summary><div class="callout-body"><p>在電腦上，目錄會固定在右邊，跟著你捲動頁面，點目錄就能跳到文章的那一段；在手機上，目錄收在文章開頭，點開就能看。</p><p>分享區塊可以複製文章連結，或用裝置的分享選單分享到其他應用程式；也可以指定某一個章節來分享。</p></div></details>
+<p>文章裡可能會穿插提示框，有補充、提示、注意、細節四種，點標題列就能展開或收起。文章也支援程式碼框、表格等格式，我會盡量用最方便閱讀的方式呈現。</p>
+<p>文章內容五花八門，可能是技術分享、可能是各種心得，之後會透過子分類和標籤整理的。</p>
+<h2 id="whats-still-to-come">網站未來還會有什麼？</h2>
+<ul>
+<li><strong>文章相關功能</strong>：子分類、標籤、封存</li>
+<li><strong>專案、筆記</strong>：放我的專案作品和學習筆記</li>
+<li><strong>CV 和其他連結</strong>：等我有內容後就會公開</li>
+<li><strong>站內搜尋</strong>：更容易查找文章</li>
+<li><strong>留言、互動問答</strong>：我私心想要的，理論上會提供匿名和具名兩種，可以在文章下方或者獨立開一處專門問答（尚未決定）。</li>
+</ul>
+<p>大致上這些是確定會有的（雖然實作時間不確定），如果有什麼想要的功能、或者希望哪個先做，都歡迎來跟我許願！</p>
+<h2 id="getting-in-touch">如何聯繫我？</h2>
+<p>點擊最下方的 Email 圖示，或首頁及關於頁上的 Email 按鈕，就能複製我的 Email 地址或直接寄信給我。</p></div><div class="article-end"><section class="share-block share-block-end" aria-labelledby="share-heading-end" data-share-block><p class="share-heading" id="share-heading-end">分享這篇文章</p><div class="share-actions"><button type="button" class="share-button" data-share-copy data-done-label="已複製"><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">複製連結</span></button><button type="button" class="share-button" data-share-more hidden><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">更多分享方式</span></button><button type="button" class="share-button" data-share-pick aria-expanded="false" aria-controls="share-card-end"><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 6h11" />
+  <path d="M12 12h8" />
+  <path d="M15 18h5" />
+  <path d="M5 6v.01" />
+  <path d="M8 12v.01" />
+  <path d="M11 18v.01" />
+</svg>
+</span><span class="share-label">指定章節</span></button></div><p class="visually-hidden" aria-live="polite" data-share-status></p><div class="share-card" id="share-card-end" role="dialog" aria-labelledby="share-card-title-end" hidden data-share-card><div class="share-card-head"><span id="share-card-title-end">選一個章節</span><button type="button" class="share-card-close" aria-label="關閉" data-share-close><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button></div><ul class="share-card-list"><li><button type="button" aria-pressed="false" data-section="a-few-tips">小提醒</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="language-and-theme">語言與深淺色</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="ai-translation-labels">AI 翻譯標記</button></li><li><button type="button" aria-pressed="false" data-section="whats-on-the-site">網站上有什麼？</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="on-every-page">每一頁</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="home">首頁</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="schedule">行程</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="about">關於</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="blog-posts">文章頁</button></li><li><button type="button" aria-pressed="false" data-section="whats-still-to-come">網站未來還會有什麼？</button></li><li><button type="button" aria-pressed="false" data-section="getting-in-touch">如何聯繫我？</button></li></ul><div class="share-card-actions"><button type="button" class="share-button" data-share-copy data-done-label="已複製" disabled><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">複製連結</span></button><button type="button" class="share-button" data-share-more hidden disabled><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">更多分享方式</span></button></div><p class="share-card-hint" data-share-hint>先點一個章節</p></div></section></div></article><aside class="article-side"><nav class="toc toc-side" aria-labelledby="toc-label-side"><p class="toc-label" id="toc-label-side">目錄</p><ol class="toc-list" data-toc-list><li><a href="#a-few-tips" data-toc-link="a-few-tips">小提醒</a></li><li class="is-sub"><a href="#language-and-theme" data-toc-link="language-and-theme">語言與深淺色</a></li><li class="is-sub"><a href="#ai-translation-labels" data-toc-link="ai-translation-labels">AI 翻譯標記</a></li><li><a href="#whats-on-the-site" data-toc-link="whats-on-the-site">網站上有什麼？</a></li><li class="is-sub"><a href="#on-every-page" data-toc-link="on-every-page">每一頁</a></li><li class="is-sub"><a href="#home" data-toc-link="home">首頁</a></li><li class="is-sub"><a href="#schedule" data-toc-link="schedule">行程</a></li><li class="is-sub"><a href="#about" data-toc-link="about">關於</a></li><li class="is-sub"><a href="#blog-posts" data-toc-link="blog-posts">文章頁</a></li><li><a href="#whats-still-to-come" data-toc-link="whats-still-to-come">網站未來還會有什麼？</a></li><li><a href="#getting-in-touch" data-toc-link="getting-in-touch">如何聯繫我？</a></li></ol></nav><section class="share-block share-block-side" aria-labelledby="share-heading-side" data-share-block><p class="share-heading" id="share-heading-side">分享這篇文章</p><div class="share-actions"><button type="button" class="share-button" data-share-copy data-done-label="已複製"><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">複製連結</span></button><button type="button" class="share-button" data-share-more hidden><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">更多分享方式</span></button><button type="button" class="share-button" data-share-pick aria-expanded="false" aria-controls="share-card-side"><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 6h11" />
+  <path d="M12 12h8" />
+  <path d="M15 18h5" />
+  <path d="M5 6v.01" />
+  <path d="M8 12v.01" />
+  <path d="M11 18v.01" />
+</svg>
+</span><span class="share-label">指定章節</span></button></div><p class="visually-hidden" aria-live="polite" data-share-status></p><div class="share-card" id="share-card-side" role="dialog" aria-labelledby="share-card-title-side" hidden data-share-card><div class="share-card-head"><span id="share-card-title-side">選一個章節</span><button type="button" class="share-card-close" aria-label="關閉" data-share-close><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button></div><ul class="share-card-list"><li><button type="button" aria-pressed="false" data-section="a-few-tips">小提醒</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="language-and-theme">語言與深淺色</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="ai-translation-labels">AI 翻譯標記</button></li><li><button type="button" aria-pressed="false" data-section="whats-on-the-site">網站上有什麼？</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="on-every-page">每一頁</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="home">首頁</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="schedule">行程</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="about">關於</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="blog-posts">文章頁</button></li><li><button type="button" aria-pressed="false" data-section="whats-still-to-come">網站未來還會有什麼？</button></li><li><button type="button" aria-pressed="false" data-section="getting-in-touch">如何聯繫我？</button></li></ul><div class="share-card-actions"><button type="button" class="share-button" data-share-copy data-done-label="已複製" disabled><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">複製連結</span></button><button type="button" class="share-button" data-share-more hidden disabled><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">更多分享方式</span></button></div><p class="share-card-hint" data-share-hint>先點一個章節</p></div></section></aside></div></div></main><footer class="site-footer frame" data-astro-cid-nx7q5jea><div class="row" data-astro-cid-nx7q5jea><p class="copyright" data-astro-cid-nx7q5jea>© 2026 Teng-Hsun Wang (王騰勳)</p><div class="groups" data-astro-cid-nx7q5jea><ul class="links" data-astro-cid-nx7q5jea><li data-astro-cid-nx7q5jea><a href="/zh/changelog/" data-astro-cid-nx7q5jea>網站紀事</a></li></ul><ul class="accounts" aria-label="帳號連結" data-astro-cid-nx7q5jea><li data-astro-cid-nx7q5jea><a href="https://github.com/tenghsunwang" target="_blank" rel="noopener" aria-label="GitHub（在新分頁開啟）" title="GitHub" data-astro-cid-nx7q5jea><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></svg>
+</a></li><li class="needs-js" data-astro-cid-nx7q5jea><div class="email needs-js email-icon" data-email data-astro-cid-bfm5rout><button type="button" class="email-trigger" aria-expanded="false" aria-controls="email-box-footer" aria-label="Email" title="Email" data-email-trigger data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+  <path d="M3 7l9 6l9 -6" />
+</svg>
+</button><div class="email-box opens-up" id="email-box-footer" role="dialog" aria-label="Email" hidden data-email-box data-u="010159gnawkcaj" data-d="moc.liamg" data-astro-cid-bfm5rout><span class="email-address" data-email-address data-astro-cid-bfm5rout></span><button type="button" class="email-close" aria-label="關閉" data-email-close data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button><div class="email-actions" data-astro-cid-bfm5rout><button type="button" class="email-action" data-email-copy data-done-label="已複製" data-astro-cid-bfm5rout><span class="when-ready" data-astro-cid-bfm5rout>複製</span><span class="when-done" data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+已複製</span></button><a class="email-action" data-email-send data-astro-cid-bfm5rout>寄信</a></div><p class="visually-hidden" aria-live="polite" data-email-status data-astro-cid-bfm5rout></p></div></div><script type="module" src="/_astro/email_box.astro_astro_type_script_index_0_lang.BybDM_JT.js"></script></li></ul></div></div></footer></body></html><script type="module" src="/_astro/article_layout.astro_astro_type_script_index_0_lang.DRz6YPiM.js"></script>
