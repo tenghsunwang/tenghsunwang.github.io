@@ -1,0 +1,1 @@
+import{s as e}from"./index.esm.BRNgnArJ.js";e(`firebase`,`13.3.0`,`app`);

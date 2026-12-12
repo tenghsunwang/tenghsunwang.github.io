@@ -1,0 +1,232 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><!-- Runs before anything is drawn, so a stored light or dark choice applies without a flash (answer 24b). --><script>(function(){const themeStorageKey = "theme";
+
+  (function () {
+    var root = document.documentElement;
+    // Marks that scripts run, so the styles can show the controls that need them.
+    root.setAttribute('data-js', '');
+    try {
+      var theme = localStorage.getItem(themeStorageKey);
+      if (theme === 'light' || theme === 'dark') root.setAttribute('data-theme', theme);
+    } catch (error) {
+      // Storage is blocked: follow the device.
+    }
+  })();
+})();</script><title>A guide to this site — Teng-Hsun Wang 王騰勳</title><meta name="description" content="A short guide to this site’s features and content, for first-time visitors."><!-- Proves to Google Search Console that this site is turtle's (2026-11-27). Keep it: removing it ends the verification. --><meta name="google-site-verification" content="_vB3SQ0OhsQGhdz2BOhbVBBd2CWeC2HaBi-l7yTFRIk"><script data-goatcounter="https://tenghsunwang.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script><link rel="canonical" href="https://tenghsunwang.github.io/blog/site-guide/"><link rel="alternate" hreflang="en" href="https://tenghsunwang.github.io/blog/site-guide/"><link rel="alternate" hreflang="zh-Hant" href="https://tenghsunwang.github.io/zh/blog/site-guide/"><link rel="alternate" hreflang="x-default" href="https://tenghsunwang.github.io/blog/site-guide/"><meta property="og:type" content="article"><meta property="og:site_name" content="Teng-Hsun Wang 王騰勳"><meta property="og:title" content="A guide to this site"><meta property="og:description" content="A short guide to this site’s features and content, for first-time visitors."><meta property="og:url" content="https://tenghsunwang.github.io/blog/site-guide/"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="zh_TW"><meta property="og:image" content="https://tenghsunwang.github.io/blog/site-guide/share.png?v=0a105773"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="A guide to this site"><meta name="twitter:card" content="summary_large_image"><!-- Site icon (question 91): tabs and search results use the SVG, which turns gold in dark
+     mode like the site; the .ico is for older browsers and apps that ask for /favicon.ico; the
+     PNG is the iPhone home screen tile. The files are in public/. --><link rel="icon" href="/favicon.ico" sizes="32x32"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="sitemap" href="/sitemap-index.xml"><!-- Fonts: the files are part of this site (astro.config.mjs). Inter is fetched early because every page uses it. --><style>@font-face{font-family:Inter-5720d98ea1b8fc36;src:url("/_astro/fonts/cb13050e68e771d7.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 900;font-style:normal;}@font-face{font-family:"Inter-5720d98ea1b8fc36 fallback: Arial";src:local("Arial");font-display:swap;font-weight:100 900;font-style:normal;size-adjust:107.1194%;ascent-override:90.4365%;descent-override:22.518%;line-gap-override:0%;}:root{--font-inter:Inter-5720d98ea1b8fc36,"Inter-5720d98ea1b8fc36 fallback: Arial","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans TC",sans-serif;}</style><link rel="preload" href="/_astro/fonts/cb13050e68e771d7.woff2" as="font" type="font/woff2" crossorigin><style>@font-face{font-family:"JetBrains Mono-e91520fd6e1632a9";src:url("/_astro/fonts/bf8ca0316d388fb6.woff2") format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-weight:100 800;font-style:normal;}@font-face{font-family:"JetBrains Mono-e91520fd6e1632a9 fallback: Courier New";src:local("Courier New");font-display:swap;font-weight:100 800;font-style:normal;size-adjust:99.9837%;ascent-override:102.0166%;descent-override:30.0049%;}:root{--font-jetbrains-mono:"JetBrains Mono-e91520fd6e1632a9","JetBrains Mono-e91520fd6e1632a9 fallback: Courier New","PingFang TC","Microsoft JhengHei","Noto Sans CJK TC","Noto Sans TC",monospace;}</style><style>.tag-list[data-astro-cid-olgh3ani]{gap:var(--space-2);flex-wrap:wrap;margin:0;padding:0;list-style:none;display:flex}.tag[data-astro-cid-olgh3ani]{border:var(--border-thin) solid var(--color-line-strong);border-radius:var(--radius-pill);color:var(--color-accent);font-family:var(--font-mono);font-size:var(--text-2xs);transition:border-color var(--duration-fast);align-items:baseline;gap:.6em;padding:.125rem .625rem;line-height:1.5;text-decoration:none;display:inline-flex}.tag[data-astro-cid-olgh3ani]:hover{border-color:var(--color-accent)}.tag[data-astro-cid-olgh3ani]:focus-visible{border-radius:var(--radius-pill)}.tag-count[data-astro-cid-olgh3ani]{color:var(--color-text-muted)}
+.translation-notice[data-astro-cid-e2c44tfb]{border:var(--border-thin) solid var(--color-line);border-radius:var(--radius-md);background:var(--color-surface);color:var(--color-text);font-family:var(--font-mono);font-size:var(--text-xs);line-height:var(--leading-body);margin:0;padding:.625rem .875rem}.translation-notice[data-astro-cid-e2c44tfb] a[data-astro-cid-e2c44tfb]{text-decoration-thickness:var(--border-thin);text-underline-offset:3px;white-space:nowrap}
+</style><link rel="stylesheet" href="/_astro/article_layout.DxfxTOJc.css"><link rel="stylesheet" href="/_astro/global.B_exsv4J.css"></head><body><a class="skip-link" href="#main" data-astro-cid-qeuwcx36>Skip to content</a><header class="site-header" data-site-header data-astro-cid-slloljhn><div class="frame bar" data-astro-cid-slloljhn><a class="brand" href="/" data-astro-cid-slloljhn><span class="brand-latin" data-astro-cid-slloljhn>Teng-Hsun Wang</span><span class="brand-han" lang="zh-Hant" data-astro-cid-slloljhn>王騰勳</span></a><button class="menu-button" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-menu" data-disclosure data-astro-cid-slloljhn><span class="when-closed" data-astro-cid-slloljhn><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M4 6h16" />
+  <path d="M7 12h13" />
+  <path d="M10 18h10" />
+</svg>
+</span><span class="when-open" data-astro-cid-slloljhn><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</span></button><nav class="menu" id="site-menu" aria-label="Main menu" data-disclosure-panel data-astro-cid-slloljhn><ul data-astro-cid-slloljhn><li data-astro-cid-slloljhn><a href="/" data-astro-cid-slloljhn>Home</a></li><li data-astro-cid-slloljhn><a href="/blog/" data-current data-astro-cid-slloljhn>Blog</a></li><li data-astro-cid-slloljhn><a href="/schedule/" data-astro-cid-slloljhn>Schedule</a></li><li data-astro-cid-slloljhn><a href="/qa/" data-astro-cid-slloljhn>Q&amp;A</a></li><li data-astro-cid-slloljhn><a href="/about/" data-astro-cid-slloljhn>About</a></li></ul></nav><div class="tools" data-astro-cid-slloljhn><a class="language-switch" href="/zh/blog/site-guide/" lang="zh-Hant" hreflang="zh-Hant" data-language-switch="zh" data-storage-key="language" data-astro-cid-c3bkegfl>中文</a><script type="module">document.addEventListener(`click`,e=>{let t=e.target instanceof Element?e.target.closest(`[data-language-switch]`):null;if(t)try{localStorage.setItem(t.dataset.storageKey,t.dataset.languageSwitch)}catch{}});</script><div class="theme-switch" data-theme-switch data-storage-key="theme" data-astro-cid-rsqeiz6u><button class="button" type="button" aria-label="Theme" aria-expanded="false" aria-controls="theme-panel" data-disclosure data-astro-cid-rsqeiz6u><span class="current" data-shows="light" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</svg>
+</span><span class="current" data-shows="dark" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</svg>
+</span><span class="current" data-shows="system" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" />
+  <path d="M7 20h10" />
+  <path d="M9 16v4" />
+  <path d="M15 16v4" />
+</svg>
+</span></button><fieldset class="panel" id="theme-panel" data-disclosure-panel data-astro-cid-rsqeiz6u><legend class="visually-hidden" data-astro-cid-rsqeiz6u>Theme</legend><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="light" data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</svg>
+Light</span></label><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="dark" data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</svg>
+Dark</span></label><label class="choice" data-astro-cid-rsqeiz6u><input class="visually-hidden" type="radio" name="theme-choice" value="system" checked data-astro-cid-rsqeiz6u><span class="row" data-astro-cid-rsqeiz6u><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 5a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v10a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1v-10" />
+  <path d="M7 20h10" />
+  <path d="M9 16v4" />
+  <path d="M15 16v4" />
+</svg>
+System</span></label></fieldset></div><script type="module">var e=document.documentElement,t=document.querySelectorAll(`[data-theme-switch]`),n=t[0]?.dataset.storageKey??`theme`,r=e=>e===`light`||e===`dark`||e===`system`;function i(){let t=e.getAttribute(`data-theme`);return t===`light`||t===`dark`?t:`system`}function a(t){t===`system`?e.removeAttribute(`data-theme`):e.setAttribute(`data-theme`,t);for(let e of document.querySelectorAll(`[data-theme-switch] input[type="radio"]`))e.checked=e.value===t}function o(e){try{e===`system`?localStorage.removeItem(n):localStorage.setItem(n,e)}catch{}}a(i());for(let e of t)e.addEventListener(`change`,e=>{let t=e.target;t instanceof HTMLInputElement&&r(t.value)&&(a(t.value),o(t.value))});window.addEventListener(`storage`,e=>{e.key===n&&a(r(e.newValue)?e.newValue:`system`)});</script></div></div></header><script type="module">var e=document.querySelectorAll(`[data-site-header]`),t=()=>{for(let t of e)t.toggleAttribute(`data-scrolled`,window.scrollY>0)};t(),window.addEventListener(`scroll`,t,{passive:!0});var n=()=>document.querySelectorAll(`[data-disclosure]`),r=e=>document.getElementById(e.getAttribute(`aria-controls`)??``),i=e=>e.getAttribute(`aria-expanded`)===`true`;function a(e,t){e.setAttribute(`aria-expanded`,String(t)),r(e)?.toggleAttribute(`data-open`,t)}document.addEventListener(`click`,e=>{let t=e.target instanceof Element?e.target:null,o=t?.closest(`[data-disclosure]`)??null;for(let e of n())e===o?a(e,!i(e)):i(e)&&!r(e)?.contains(t)&&a(e,!1)}),document.addEventListener(`keydown`,e=>{if(e.key===`Escape`)for(let e of n())i(e)&&(a(e,!1),e.focus())});</script><main id="main" class="frame" tabindex="-1" data-astro-cid-qeuwcx36><div class="content wide" data-astro-cid-qeuwcx36><div class="article-page has-toc" data-article data-article-title="A guide to this site"><article class="article"><header class="article-header"><h1 class="article-title">A guide to this site</h1><p class="article-dates"><time datetime="2026-11-29">Nov 29, 2026</time></p><ul class="tag-list" aria-label="Tags" data-astro-cid-olgh3ani><li data-astro-cid-olgh3ani><a class="tag" href="/tags/website/" data-astro-cid-olgh3ani>Website</a></li></ul></header><div class="article-notice"><p class="translation-notice" data-astro-cid-e2c44tfb>Translated from Chinese by AI and reviewed by me. If anything differs, the Chinese original prevails. <a href="/zh/blog/site-guide/" hreflang="zh-Hant" data-astro-cid-e2c44tfb>Read the Chinese original</a></p></div><details class="toc toc-folded"><summary>Contents</summary><nav aria-label="Contents"><ol class="toc-list"><li><a href="#a-few-tips" data-toc-link="a-few-tips">A few tips</a></li><li class="is-sub"><a href="#language-and-theme" data-toc-link="language-and-theme">Language and theme</a></li><li class="is-sub"><a href="#ai-translation-labels" data-toc-link="ai-translation-labels">AI translation labels</a></li><li><a href="#whats-on-the-site" data-toc-link="whats-on-the-site">What’s on the site?</a></li><li class="is-sub"><a href="#on-every-page" data-toc-link="on-every-page">On every page</a></li><li class="is-sub"><a href="#home" data-toc-link="home">Home</a></li><li class="is-sub"><a href="#schedule" data-toc-link="schedule">Schedule</a></li><li class="is-sub"><a href="#about" data-toc-link="about">About</a></li><li class="is-sub"><a href="#blog-posts" data-toc-link="blog-posts">Blog posts</a></li><li><a href="#whats-still-to-come" data-toc-link="whats-still-to-come">What’s still to come?</a></li><li><a href="#getting-in-touch" data-toc-link="getting-in-touch">Getting in touch</a></li></ol></nav></details><div class="prose"><p>Good morning, good afternoon and good evening, and welcome to my personal website. I am Teng-Hsun Wang, currently a student in the Department of Computer Science and Information Engineering at National Taiwan University. If this is your first visit, this post is for you: it gives a quick tour of the site’s features and content.</p>
+<h2 id="a-few-tips">A few tips</h2>
+<h3 id="language-and-theme">Language and theme</h3>
+<p>Two buttons at the top right of every page let you read the site the way you prefer:</p>
+<ul>
+<li><strong>Language</strong>: the language button switches between Chinese and English.</li>
+<li><strong>Theme</strong>: the icon button lets you choose Light, Dark or System.</li>
+</ul>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>Note</span></summary><div class="callout-body"><p>By default, both the language and the theme follow your system settings. Once you choose for yourself, the site remembers your choice and uses it automatically next time.</p></div></details>
+<h3 id="ai-translation-labels">AI translation labels</h3>
+<p>For now, some content on this site is written in only one language and then translated into the other by AI, with the translated version labelled as such. I have read every translation and checked that the meaning is broadly accurate; where the two differ, the original prevails. I will also do my best to offer complete versions in both languages.</p>
+<h2 id="whats-on-the-site">What’s on the site?</h2>
+<h3 id="on-every-page">On every page</h3>
+<p>Besides the language and theme buttons, every page has:</p>
+<ul>
+<li><strong>Menu</strong>: at the top of the page, with Home, Blog, Schedule and About; click any of them to go straight to that page.</li>
+<li><strong>Footer links</strong>: at the bottom right of the page are small GitHub and Email icons. GitHub opens my GitHub profile in a new tab.</li>
+</ul>
+<details class="callout callout-tip" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12h1m8 -9v1m8 8h1m-15.4 -6.4l.7 .7m12.1 -.7l-.7 .7"></path>
+  <path d="M9 16a5 5 0 1 1 6 0a3.5 3.5 0 0 0 -1 3a2 2 0 0 1 -4 0a3.5 3.5 0 0 0 -1 -3"></path>
+  <path d="M9.7 17l4.6 0"></path>
+</svg>Tip</span></summary><div class="callout-body"><p>Clicking Email opens a small card: ‘Copy’ copies my Gmail address to your clipboard, and ‘Send email’ opens your default email app with the recipient already filled in.</p></div></details>
+<h3 id="home">Home</h3>
+<p>The home page shows my name, my current role, a short introduction, and GitHub and Email buttons. I have not yet found a suitable photo for it (my apologies).</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>Note</span></summary><div class="callout-body"><p>If you have a photo to suggest, or any other ideas, please, please let me know!</p></div></details>
+<p>Later on, I hope to add recent news and a site changelog to the home page, so that you can see more quickly what is new. I expect this to be among the first things I build.</p>
+<h3 id="schedule">Schedule</h3>
+<p>The schedule has month and week views, showing when I am busy (each entry shows its category, or simply ‘Personal’). Times are shown in Taipei time by default; if you are in a different time zone, you can switch to your own.</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>Note</span></summary><div class="callout-body"><p>You do not need to sign in to view the schedule. If it fails to load, the calendar stays empty and shows ‘The schedule couldn’t be loaded just now.’, with a ‘Try again’ button.</p></div></details>
+<details class="callout callout-details"><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M13 5h8"></path>
+  <path d="M13 9h5"></path>
+  <path d="M13 15h8"></path>
+  <path d="M13 19h5"></path>
+  <path d="M3 5a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4"></path>
+  <path d="M3 15a1 1 0 0 1 1 -1h4a1 1 0 0 1 1 1v4a1 1 0 0 1 -1 1h-4a1 1 0 0 1 -1 -1l0 -4"></path>
+</svg>Details</span></summary><div class="callout-body"><p>If I have given your account access, use the link I sent you to sign in with your Google account. Once signed in, you will see the details of each entry, as well as my to-do list.</p><p>Unless you sign out or clear the site’s data, you will stay signed in the next time you open the page.</p></div></details>
+<h3 id="about">About</h3>
+<p>If you would like to know more about me, do visit the About page. At the top are my name and contact links; below are a full introduction and my education and experience. There is not much experience there yet, but I hope to add more as time goes on :D</p>
+<h3 id="blog-posts">Blog posts</h3>
+<p>Every post has a publication date and a share section; posts that have been updated also show when, and posts with headings have a table of contents.</p>
+<details class="callout callout-note" open><summary class="callout-head"><svg class="icon callout-arrow" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M6 9l6 6l6 -6"></path>
+</svg><span class="callout-label"><svg class="icon callout-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0"></path>
+  <path d="M12 9h.01"></path>
+  <path d="M11 12h1v4h1"></path>
+</svg>Note</span></summary><div class="callout-body"><p>On a computer, the table of contents stays fixed on the right as you scroll, and clicking an entry takes you to that part of the post. On a phone, it is folded away at the start of the post; tap it to open.</p><p>From the share section you can copy the post’s link, or share it to other apps through your device’s share menu. You can also choose a particular section to share.</p></div></details>
+<p>Posts may include callout boxes of four kinds: Note, Tip, Caution and Details. Click the top bar of a box to expand or collapse it. Posts also support code blocks, tables and other formats, and I will do my best to present everything in the way that is easiest to read.</p>
+<p>The posts will cover all sorts of things, from technical write-ups to reflections of every kind, and I will organise them with sub-categories and tags in due course.</p>
+<h2 id="whats-still-to-come">What’s still to come?</h2>
+<ul>
+<li><strong>More for the blog</strong>: sub-categories, tags and an archive</li>
+<li><strong>Projects and notes</strong>: a home for my projects and study notes</li>
+<li><strong>CV and other links</strong>: published once I have something to put there</li>
+<li><strong>Site search</strong>: to make posts easier to find</li>
+<li><strong>Comments and Q&#x26;A</strong>: a personal wish of mine. In principle there will be both anonymous and named options, either beneath each post or in a separate Q&#x26;A section (still undecided).</li>
+</ul>
+<p>These are more or less certain to arrive, though I cannot yet say when. If there is a feature you would like, or one you would like to see sooner, do send me your wishes!</p>
+<h2 id="getting-in-touch">Getting in touch</h2>
+<p>Click the Email icon at the bottom of the page, or the Email button on the home page or the About page, to copy my email address or write to me directly.</p></div><div class="article-end"><section class="share-block share-block-end" aria-labelledby="share-heading-end" data-share-block><p class="share-heading" id="share-heading-end">Share this post</p><div class="share-actions"><button type="button" class="share-button" data-share-copy data-done-label="Copied"><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">Copy link</span></button><button type="button" class="share-button" data-share-more hidden><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">More options</span></button><button type="button" class="share-button" data-share-pick aria-expanded="false" aria-controls="share-card-end"><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 6h11" />
+  <path d="M12 12h8" />
+  <path d="M15 18h5" />
+  <path d="M5 6v.01" />
+  <path d="M8 12v.01" />
+  <path d="M11 18v.01" />
+</svg>
+</span><span class="share-label">Choose a section</span></button></div><p class="visually-hidden" aria-live="polite" data-share-status></p><div class="share-card" id="share-card-end" role="dialog" aria-labelledby="share-card-title-end" hidden data-share-card><div class="share-card-head"><span id="share-card-title-end">Choose a section</span><button type="button" class="share-card-close" aria-label="Close" data-share-close><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button></div><ul class="share-card-list"><li><button type="button" aria-pressed="false" data-section="a-few-tips">A few tips</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="language-and-theme">Language and theme</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="ai-translation-labels">AI translation labels</button></li><li><button type="button" aria-pressed="false" data-section="whats-on-the-site">What’s on the site?</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="on-every-page">On every page</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="home">Home</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="schedule">Schedule</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="about">About</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="blog-posts">Blog posts</button></li><li><button type="button" aria-pressed="false" data-section="whats-still-to-come">What’s still to come?</button></li><li><button type="button" aria-pressed="false" data-section="getting-in-touch">Getting in touch</button></li></ul><div class="share-card-actions"><button type="button" class="share-button" data-share-copy data-done-label="Copied" disabled><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">Copy link</span></button><button type="button" class="share-button" data-share-more hidden disabled><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">More options</span></button></div><p class="share-card-hint" data-share-hint>Pick a section first</p></div></section></div><nav class="post-pager" aria-label="Previous and next posts"><div class="pager-links"><a class="pager-link pager-next" href="/blog/chess-ai-first-players/" rel="next"><span class="pager-label">Next<span aria-hidden="true"> →</span></span><span class="pager-title">Setting up the environment and building random and greedy chess players</span></a></div></nav></article><aside class="article-side"><nav class="toc toc-side" aria-labelledby="toc-label-side"><p class="toc-label" id="toc-label-side">Contents</p><ol class="toc-list" data-toc-list><li><a href="#a-few-tips" data-toc-link="a-few-tips">A few tips</a></li><li class="is-sub"><a href="#language-and-theme" data-toc-link="language-and-theme">Language and theme</a></li><li class="is-sub"><a href="#ai-translation-labels" data-toc-link="ai-translation-labels">AI translation labels</a></li><li><a href="#whats-on-the-site" data-toc-link="whats-on-the-site">What’s on the site?</a></li><li class="is-sub"><a href="#on-every-page" data-toc-link="on-every-page">On every page</a></li><li class="is-sub"><a href="#home" data-toc-link="home">Home</a></li><li class="is-sub"><a href="#schedule" data-toc-link="schedule">Schedule</a></li><li class="is-sub"><a href="#about" data-toc-link="about">About</a></li><li class="is-sub"><a href="#blog-posts" data-toc-link="blog-posts">Blog posts</a></li><li><a href="#whats-still-to-come" data-toc-link="whats-still-to-come">What’s still to come?</a></li><li><a href="#getting-in-touch" data-toc-link="getting-in-touch">Getting in touch</a></li></ol></nav><section class="share-block share-block-side" aria-labelledby="share-heading-side" data-share-block><p class="share-heading" id="share-heading-side">Share this post</p><div class="share-actions"><button type="button" class="share-button" data-share-copy data-done-label="Copied"><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">Copy link</span></button><button type="button" class="share-button" data-share-more hidden><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">More options</span></button><button type="button" class="share-button" data-share-pick aria-expanded="false" aria-controls="share-card-side"><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 6h11" />
+  <path d="M12 12h8" />
+  <path d="M15 18h5" />
+  <path d="M5 6v.01" />
+  <path d="M8 12v.01" />
+  <path d="M11 18v.01" />
+</svg>
+</span><span class="share-label">Choose a section</span></button></div><p class="visually-hidden" aria-live="polite" data-share-status></p><div class="share-card" id="share-card-side" role="dialog" aria-labelledby="share-card-title-side" hidden data-share-card><div class="share-card-head"><span id="share-card-title-side">Choose a section</span><button type="button" class="share-card-close" aria-label="Close" data-share-close><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button></div><ul class="share-card-list"><li><button type="button" aria-pressed="false" data-section="a-few-tips">A few tips</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="language-and-theme">Language and theme</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="ai-translation-labels">AI translation labels</button></li><li><button type="button" aria-pressed="false" data-section="whats-on-the-site">What’s on the site?</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="on-every-page">On every page</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="home">Home</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="schedule">Schedule</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="about">About</button></li><li class="is-sub"><button type="button" aria-pressed="false" data-section="blog-posts">Blog posts</button></li><li><button type="button" aria-pressed="false" data-section="whats-still-to-come">What’s still to come?</button></li><li><button type="button" aria-pressed="false" data-section="getting-in-touch">Getting in touch</button></li></ul><div class="share-card-actions"><button type="button" class="share-button" data-share-copy data-done-label="Copied" disabled><span class="share-icon"><span class="when-ready"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M9 15l6 -6" />
+  <path d="M11 6l.463 -.536a5 5 0 0 1 7.071 7.072l-.534 .464" />
+  <path d="M13 18l-.397 .534a5.068 5.068 0 0 1 -7.127 0a4.972 4.972 0 0 1 0 -7.071l.524 -.463" />
+</svg>
+</span><span class="when-done"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+</span></span><span class="share-label">Copy link</span></button><button type="button" class="share-button" data-share-more hidden disabled><span class="share-icon"><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 6a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0 -6 0" />
+  <path d="M8.7 10.7l6.6 -3.4" />
+  <path d="M8.7 13.3l6.6 3.4" />
+</svg>
+</span><span class="share-label">More options</span></button></div><p class="share-card-hint" data-share-hint>Pick a section first</p></div></section></aside></div></div></main><footer class="site-footer frame" data-astro-cid-nx7q5jea><div class="row" data-astro-cid-nx7q5jea><p class="copyright" data-astro-cid-nx7q5jea>© 2026 Teng-Hsun Wang (王騰勳)</p><div class="groups" data-astro-cid-nx7q5jea><ul class="links" data-astro-cid-nx7q5jea><li data-astro-cid-nx7q5jea><a href="/changelog/" data-astro-cid-nx7q5jea>Changelog</a></li></ul><ul class="accounts" aria-label="Accounts" data-astro-cid-nx7q5jea><li data-astro-cid-nx7q5jea><a href="https://github.com/tenghsunwang" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)" title="GitHub" data-astro-cid-nx7q5jea><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.3.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2026 Fonticons, Inc. --><path fill="currentColor" d="M216.5 362.5c-66-8-112.5-55.5-112.5-117 0-25 9-52 24-70-6.5-16.5-5.5-51.5 2-66 20-2.5 47 8 63 22.5 19-6 39-9 63.5-9s44.5 3 62.5 8.5c15.5-14 43-24.5 63-22 7 13.5 8 48.5 1.5 65.5 16 19 24.5 44.5 24.5 70.5 0 61.5-46.5 108-113.5 116.5 17 11 28.5 35 28.5 62.5l0 52C323 491.5 335.5 500 350.5 494 441 459.5 512 369 512 257 512 115.5 397 0 255.5 0S0 115.5 0 257c0 111 70.5 203 165.5 237.5 13.5 5 26.5-4 26.5-17.5l0-40c-7 3-16 5-24 5-33 0-52.5-18-66.5-51.5-5.5-13.5-11.5-21.5-23-23-6-.5-8-3-8-6 0-6 10-10.5 20-10.5 14.5 0 27 9 40 27.5 10 14.5 20.5 21 33 21s20.5-4.5 32-16c8.5-8.5 15-16 21-21z"/></svg>
+</a></li><li class="needs-js" data-astro-cid-nx7q5jea><div class="email needs-js email-icon" data-email data-astro-cid-bfm5rout><button type="button" class="email-trigger" aria-expanded="false" aria-controls="email-box-footer" aria-label="Email" title="Email" data-email-trigger data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M3 7a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v10a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-10" />
+  <path d="M3 7l9 6l9 -6" />
+</svg>
+</button><div class="email-box opens-up" id="email-box-footer" role="dialog" aria-label="Email" hidden data-email-box data-u="010159gnawkcaj" data-d="moc.liamg" data-astro-cid-bfm5rout><span class="email-address" data-email-address data-astro-cid-bfm5rout></span><button type="button" class="email-close" aria-label="Close" data-email-close data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</svg>
+</button><div class="email-actions" data-astro-cid-bfm5rout><button type="button" class="email-action" data-email-copy data-done-label="Copied" data-astro-cid-bfm5rout><span class="when-ready" data-astro-cid-bfm5rout>Copy</span><span class="when-done" data-astro-cid-bfm5rout><svg class="icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M5 12l5 5l10 -10" />
+</svg>
+Copied</span></button><a class="email-action" data-email-send data-astro-cid-bfm5rout>Send email</a></div><p class="visually-hidden" aria-live="polite" data-email-status data-astro-cid-bfm5rout></p></div></div><script type="module" src="/_astro/email_box.astro_astro_type_script_index_0_lang.BybDM_JT.js"></script></li></ul></div></div></footer></body></html><script type="module" src="/_astro/article_layout.astro_astro_type_script_index_0_lang.D9clCwBd.js"></script>
