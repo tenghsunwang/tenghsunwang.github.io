@@ -1,0 +1,1 @@
+function e(){let e=location.hash.slice(1);try{return decodeURIComponent(e)}catch{return e}}function t(){try{decodeURIComponent(location.hash.slice(1))}catch{history.replaceState(history.state,``,location.pathname+location.search)}}export{e as n,t};
